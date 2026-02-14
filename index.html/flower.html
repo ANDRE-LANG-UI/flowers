@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome 💖</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at center, #ffb6d9, #ff4f81);
+  font-family: 'Segoe Script', cursive;
+  flex-direction: column;
+}
+
+.start-btn {
+  padding: 20px 40px;
+  font-size: 28px;
+  color: white;
+  background: linear-gradient(45deg, #ff0066, #ff66a3);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(255,255,255,0.7);
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  transform: scale(1.1);
+}
+</style>
+</head>
+<body>
+
+<h1>💖 Happy Valentine's Day! 💖</h1>
+<button class="start-btn" onclick="startGift()">Open Your Gift</button>
+
+<script>
+function startGift() {
+  window.location.href = "gift.html"; // <-- this is the page with your gift box
+}
+// In your current gift.html, this part:
+function goToFlowers() {
+  window.location.href = "flowers.html"; // <-- flower animation page
+}
+
+</script>
+
+</body>
+</html>
